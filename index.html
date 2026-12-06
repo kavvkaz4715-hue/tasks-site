@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мои задания ЕГЭ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <img src="gojo.jpg" alt="Персонаж" class="sticker sticker-top">
+  <img src="megumi.jpg" alt="Персонаж" class="sticker sticker-bottom">
+
+  <div class="container">
+    <h1>Банк заданий</h1>
+
+    <!-- Форма добавления нового задания прямо на сайте -->
+    <div class="card add-form">
+      <h3>Добавить новое задание</h3>
+      <input type="text" id="taskTitle" placeholder="Тема или номер (например: Задание 9. Корни)">
+      <textarea id="taskText" rows="6" placeholder="Вставь сюда скопированный текст задания с вариантами..."></textarea>
+      <input type="text" id="taskAnswer" placeholder="Правильный ответ (например: 235)">
+      <textarea id="taskExplanation" rows="3" placeholder="Пояснение / решение (необязательно)"></textarea>
+      <button onclick="addTask()">Добавить в список</button>
+    </div>
+
+    <!-- Сюда будут попадать все твои задания -->
+    <div id="tasksList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
